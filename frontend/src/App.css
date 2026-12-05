@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080d1c;
+  color: white;
+}
+
+.app {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 80% 30%, #24205b 0%, transparent 35%),
+    #080d1c;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 8%;
+}
+
+.navbar h2 span,
+.hero h1 span {
+  color: #9b8cff;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #c4c8d8;
+  text-decoration: none;
+}
+
+.login-btn,
+.start-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 13px 24px;
+  background: #7965ed;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.hero {
+  min-height: 570px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 70px 10%;
+  gap: 50px;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.tagline {
+  color: #a99cff;
+  letter-spacing: 2px;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 5vw, 65px);
+  line-height: 1.15;
+  margin-bottom: 25px;
+}
+
+.description {
+  color: #b5bbce;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.start-btn {
+  padding: 16px 30px;
+  font-size: 16px;
+}
+
+.hero-card {
+  width: 310px;
+  padding: 35px;
+  border: 1px solid #454078;
+  border-radius: 20px;
+  background: #17172f;
+  text-align: center;
+  box-shadow: 0 15px 60px #0006;
+}
+
+.ai-icon {
+  font-size: 45px;
+  color: #a99cff;
+  margin-bottom: 20px;
+}
+
+.hero-card h2 {
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.hero-card p,
+.hero-card small {
+  color: #aeb4c8;
+}
+
+.progress {
+  height: 7px;
+  background: #33334f;
+  border-radius: 10px;
+  margin: 25px 0;
+}
+
+.progress div {
+  width: 70%;
+  height: 100%;
+  background: #9885ff;
+  border-radius: 10px;
+}
+
+.features {
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.features h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.features p {
+  color: #aeb4c8;
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    padding: 20px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links a {
+    display: none;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 25px;
+  }
+
+  .hero-card {
+    width: 100%;
+    max-width: 310px;
+  }
+}
