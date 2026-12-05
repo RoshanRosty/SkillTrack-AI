@@ -1,0 +1,271 @@
+* {
+  box-sizing: border-box;
+}
+
+.career-page {
+  display: flex;
+  min-height: 100vh;
+  background: #080b18;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.career-sidebar {
+  width: 250px;
+  padding: 30px 20px;
+  background: #101529;
+  border-right: 1px solid #252b43;
+  flex-shrink: 0;
+}
+
+.career-sidebar h2 {
+  font-size: 24px;
+  margin-bottom: 45px;
+}
+
+.career-sidebar h2 span {
+  color: #9b7bff;
+}
+
+.career-menu-title {
+  color: #78819b;
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.career-sidebar a {
+  display: block;
+  text-decoration: none;
+  color: #aab2c8;
+  padding: 14px;
+  border-radius: 10px;
+  margin-bottom: 9px;
+  transition: 0.2s;
+}
+
+.career-sidebar a:hover,
+.career-sidebar a.active {
+  color: white;
+  background: linear-gradient(90deg, #673de6, #402a9d);
+}
+
+.career-main {
+  flex: 1;
+  width: 100%;
+  max-width: 1400px;
+  padding: 35px;
+  margin: 0 auto;
+}
+
+.career-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 35px;
+}
+
+.career-header h1 {
+  font-size: 28px;
+  margin: 0 0 8px;
+}
+
+.career-header p {
+  color: #929bb5;
+  margin: 0;
+}
+
+.ai-status {
+  color: #51e6a0;
+  background: #12352c;
+  padding: 10px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.career-welcome {
+  text-align: center;
+  padding: 35px 20px;
+  border: 1px solid #39305f;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #171c3a, #29174b);
+  margin-bottom: 35px;
+}
+
+.career-avatar {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 15px;
+  background: #7048db;
+  border-radius: 16px;
+  font-size: 28px;
+}
+
+.career-welcome h2 {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.career-welcome p {
+  color: #b7bdd1;
+  line-height: 1.7;
+}
+
+.career-suggestions h3 {
+  margin-bottom: 20px;
+}
+
+.suggestion-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.suggestion-grid button {
+  text-align: left;
+  padding: 22px;
+  border: 1px solid #292f49;
+  border-radius: 14px;
+  background: #11172b;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.suggestion-grid button:hover {
+  border-color: #8b65ff;
+  transform: translateY(-3px);
+}
+
+.suggestion-grid span {
+  display: block;
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.suggestion-grid strong,
+.suggestion-grid small {
+  display: block;
+}
+
+.suggestion-grid small {
+  color: #939db8;
+  margin-top: 8px;
+}
+
+.career-chat {
+  margin-top: 35px;
+  background: #11172b;
+  border: 1px solid #292f49;
+  border-radius: 16px;
+  padding: 22px;
+}
+
+.chat-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chat-heading span {
+  color: #51e6a0;
+  font-size: 13px;
+}
+
+.chat-messages {
+  min-height: 180px;
+  max-height: 350px;
+  overflow-y: auto;
+  padding: 20px 0;
+}
+
+.chat-message {
+  max-width: 80%;
+  width: fit-content;
+  padding: 13px 16px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  line-height: 1.6;
+}
+
+.chat-message.ai {
+  background: #202844;
+  color: #e1e6f5;
+}
+
+.chat-message.user {
+  background: #633fd1;
+  margin-left: auto;
+  color: white;
+}
+
+.chat-input {
+  display: flex;
+  gap: 10px;
+  border: 1px solid #343c5b;
+  border-radius: 12px;
+  padding: 8px;
+}
+
+.chat-input input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 15px;
+}
+
+.chat-input button {
+  background: #7048db;
+  border: none;
+  color: white;
+  padding: 0 20px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.chat-note {
+  color: #78819b;
+  font-size: 12px;
+  text-align: center;
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .career-page {
+    flex-direction: column;
+  }
+
+  .career-sidebar {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .career-sidebar h2 {
+    margin-bottom: 15px;
+  }
+
+  .career-sidebar a {
+    display: inline-block;
+    padding: 9px;
+    font-size: 12px;
+  }
+
+  .career-main {
+    padding: 20px 15px;
+  }
+
+  .career-header h1 {
+    font-size: 22px;
+  }
+
+  .suggestion-grid {
+    grid-template-columns: 1fr;
+  }
+}

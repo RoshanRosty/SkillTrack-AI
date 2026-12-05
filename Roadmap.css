@@ -1,0 +1,277 @@
+.roadmap-page {
+  display: flex;
+  min-height: 100vh;
+  background: #080b18;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.roadmap-sidebar {
+  width: 250px;
+  flex-shrink: 0;
+  padding: 30px 20px;
+  background: #101529;
+  border-right: 1px solid #252b43;
+}
+
+.roadmap-sidebar h2 {
+  font-size: 24px;
+  margin-bottom: 45px;
+}
+
+.roadmap-sidebar h2 span {
+  color: #9b7bff;
+}
+
+.roadmap-sidebar p {
+  color: #78819b;
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.roadmap-sidebar a {
+  display: block;
+  text-decoration: none;
+  color: #aab2c8;
+  padding: 14px;
+  border-radius: 10px;
+  margin-bottom: 9px;
+}
+
+.roadmap-sidebar a:hover,
+.roadmap-sidebar a.active {
+  color: white;
+  background: linear-gradient(90deg, #673de6, #402a9d);
+}
+
+.roadmap-main {
+  flex: 1;
+  width: 100%;
+  max-width: 1400px;
+  padding: 35px;
+  margin: 0 auto;
+}
+
+.roadmap-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 35px;
+}
+
+.roadmap-header h1 {
+  font-size: 28px;
+  margin: 0 0 8px;
+}
+
+.roadmap-header p {
+  color: #929bb5;
+}
+
+.roadmap-header span {
+  color: #bba5ff;
+  background: #251c46;
+  padding: 10px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.roadmap-welcome {
+  padding: 30px;
+  text-align: center;
+  background: linear-gradient(135deg, #171c3a, #29174b);
+  border: 1px solid #39305f;
+  border-radius: 18px;
+  margin-bottom: 25px;
+}
+
+.roadmap-welcome h2 {
+  font-size: 25px;
+}
+
+.roadmap-welcome p {
+  color: #b7bdd1;
+}
+
+.roadmap-career {
+  padding: 22px;
+  background: #11172b;
+  border: 1px solid #292f49;
+  border-radius: 14px;
+  margin-bottom: 22px;
+}
+
+.roadmap-career label {
+  display: block;
+  margin-bottom: 12px;
+  color: #c5cce0;
+}
+
+.roadmap-career select {
+  width: 100%;
+  padding: 14px;
+  background: #080b18;
+  color: white;
+  border: 1px solid #343c5b;
+  border-radius: 9px;
+  outline: none;
+}
+
+.roadmap-progress {
+  padding: 25px;
+  background: #11172b;
+  border: 1px solid #292f49;
+  border-radius: 14px;
+  margin-bottom: 30px;
+}
+
+.progress-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.progress-heading h2 {
+  margin: 0 0 8px;
+}
+
+.progress-heading p {
+  color: #939db8;
+  margin: 0;
+}
+
+.progress-heading strong {
+  color: #bba5ff;
+  font-size: 26px;
+}
+
+.progress-track {
+  width: 100%;
+  height: 12px;
+  background: #252b43;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #7048db, #a78bfa);
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+.roadmap-topics h2 {
+  margin-bottom: 22px;
+}
+
+.roadmap-topic {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 20px;
+  background: #11172b;
+  border: 1px solid #292f49;
+  border-radius: 13px;
+  margin-bottom: 14px;
+}
+
+.topic-number {
+  min-width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #39276c;
+  color: #c7b5ff;
+  font-weight: bold;
+}
+
+.topic-content {
+  flex: 1;
+}
+
+.topic-content h3 {
+  font-size: 16px;
+  margin: 0 0 8px;
+}
+
+.topic-content p {
+  color: #939db8;
+  font-size: 13px;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.complete-btn,
+.completed-btn {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.complete-btn {
+  background: #4930a5;
+  color: white;
+}
+
+.completed-btn {
+  background: #173c2d;
+  color: #65e6a4;
+}
+
+.roadmap-success {
+  margin-top: 25px;
+  padding: 20px;
+  text-align: center;
+  background: #173c2d;
+  color: #65e6a4;
+  border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+  .roadmap-page {
+    flex-direction: column;
+  }
+
+  .roadmap-sidebar {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .roadmap-sidebar h2 {
+    margin-bottom: 15px;
+  }
+
+  .roadmap-sidebar a {
+    display: inline-block;
+    padding: 9px;
+    font-size: 12px;
+  }
+
+  .roadmap-main {
+    padding: 20px 15px;
+  }
+
+  .roadmap-header h1 {
+    font-size: 22px;
+  }
+
+  .roadmap-topic {
+    flex-wrap: wrap;
+  }
+
+  .topic-content {
+    min-width: 150px;
+  }
+
+  .complete-btn,
+  .completed-btn {
+    margin-left: 58px;
+  }
+}
